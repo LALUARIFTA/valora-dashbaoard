@@ -1,5 +1,7 @@
 # Valora Dashboard
 
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+
 Template frontend untuk dashboard investasi multi-aset. Jelajahi portofolio, dompet virtual, transaksi, dan analitik tanpa login atau backend.
 
 **[Buka demo di GitHub Pages →](https://laluarifta.github.io/valora-dashbaoard/)**
